@@ -10,7 +10,7 @@ This is the public release and community repository for PBLogfileViewer.
 
 ## Downloads
 
-Download the latest Windows installer from the [Releases](../../releases) page.
+Download the latest Windows installer from the [DOWNLOAD](../../releases) page.
 
 ## Documentation
 
