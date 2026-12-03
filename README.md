@@ -10,7 +10,7 @@ This is the public release and community repository for PBLogfileViewer.
 
 ## Downloads
 
-Click the link below to open the latest release. The Assets section contains the Windows MSI installer:
+Click the link below to open the latest release. The Assets section at the end of the page contains the Windows MSI installer:
 https://github.com/MaryHuanaBY/PBLogfileViewer-Releases/releases/tag/v1.0.0-beta.1#assets
 
 ## Documentation
