@@ -11,7 +11,7 @@ This is the public release and community repository for PBLogfileViewer.
 
 ## Downloads
 
-Download the latest version **1.0.0-beta.2** from the [latest release](https://github.com/MaryHuanaBY/PBLogfileViewer-Releases/releases/tag/v1.0.0-beta.2).
+Version **1.0.0-beta.2** [DOWNLOAD](https://github.com/MaryHuanaBY/PBLogfileViewer-Releases/releases/tag/v1.0.0-beta.2).
 
 The Assets section at the end of the release page contains the installers for the following platforms:
 
