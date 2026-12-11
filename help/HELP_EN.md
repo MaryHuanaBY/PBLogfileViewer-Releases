@@ -21,9 +21,20 @@ The installation directory can be selected freely during installation. It is rec
 3. Follow the instructions provided by the installer.
 4. Once installation is complete, PBLogfileViewer can be started from the Start menu or using the desktop icon.
 
-### 2.2 Linux and macOS
+### 2.2 macOS
 
-Support for Linux and macOS is planned for future versions.
+PBLogfileViewer is installed on macOS using a DMG. Download the DMG that matches your Mac's architecture (macos-arm64 for Apple Silicon, macos-x64 for Intel) and open it.
+Then move PBLogfileViewer to the Applications folder. The beta versions are not yet signed, so Gatekeeper must be told that the app may be opened.
+To do this, run the following command in the Terminal:
+
+```
+xattr -dr com.apple.quarantine /Applications/PBLogfileViewer.app
+```
+After that, the app starts as usual.
+
+### 2.3 Linux
+
+Support is planned for future versions.
 
 ## 3. Working with PBLogfileViewer
 
@@ -172,7 +183,7 @@ Right-clicking a chart opens a floating menu bar.
 It contains the following functions in this order:
 
 - **Measurement Data Display:** Switches between reduced and complete display of the measurement data.
-- **Measurement Selection Dialog:** Reopens the measurement selection dialog.
+- **File Selection Dialog:** Reopens the file selection dialog.
 - **Time Measurement:** Allows the time interval between two events to be measured.
 - **Configuration:** Opens the configuration dialog.
 
@@ -237,8 +248,7 @@ The configuration is saved when the dialog is closed and remains available after
 
 #### Zooming
 
-The displayed time range can be enlarged or reduced using the mouse wheel only.
-Clicking the mouse wheel resets the display to 100 per cent.
+You can zoom in or out on the displayed time range using only the mouse wheel. Clicking the mouse wheel or, alternatively, pressing the **0** key resets the zoom level to 100 percent (normal view).
 
 Zooming is always centred precisely on the current mouse position, which remains the reference point during the zoom operation.
 
