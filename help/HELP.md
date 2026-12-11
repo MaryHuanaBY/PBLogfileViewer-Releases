@@ -21,9 +21,20 @@ die Anwendung in der üblichen Windows-Programmordnerstruktur zu installieren.
 3. Den Anweisungen des Installationsprogramms folgen.
 4. Nach Abschluss der Installation kann PBLogfileViewer über das Startmenü oder das Desktop-Symbol gestartet werden.
 
-### 2.2 Linux und macOS
+### 2.2 macOS
 
-Unterstützung für Linux und macOS ist für zukünftige Versionen vorgesehen.
+PBLogfileViewer wird unter macOS über ein dmg installiert. Dazu das dmg passend zur Architektur (macos-arm64 für Apple Silicon, macos-x64 für Intel) laden und öffnen. 
+Dann PBLogfileViewer in den Applikationsordner verschieben. Die Betaversionen sind noch nicht signiert, deswegen muss Gatekeeper darüber informiert werden dass die App geöffnet werden darf. 
+Dafür den folgenden Befehl im Terminal ausführen:
+
+```
+xattr -dr com.apple.quarantine /Applications/PBLogfileViewer.app
+```
+Danach startet die App wie gehabt.
+
+### 2.3 Linux
+
+Unterstützung ist für zukünftige Versionen vorgesehen.
 
 ## 3. Arbeiten mit PBLogfileViewer
 
@@ -63,7 +74,7 @@ Mit einem Klick auf **Öffnen** wird der Dateiauswahldialog geschlossen. Unmitte
 
 ### 3.2 Messwerte auswählen
 
-Nach dem Laden der LOG-Datei erscheint ein Dialog zur Auswahl der anzuzeigenden Messwerte.
+Nach dem Öffnen der LOG-Datei erscheint der Dateiauswahldialog zur Auswahl der Messwerte.
 
 Die verfügbaren Messwerte werden in einer hierarchischen Baumstruktur dargestellt.
 
@@ -238,8 +249,7 @@ Die Konfiguration wird nach Beenden des Dialogs gespeichert un steht nach einen 
 
 #### Zoomen
 
-Die Vergrößerung bzw. Verkleinerung des dargestellten Zeitbereichs erfolgt ausschließlich über das Mausrad.
-Klickt man das Mausrad wird der Zoomfaktor auf 100 Prozent zurückgesetzt.
+Die Vergrößerung bzw. Verkleinerung des dargestellten Zeitbereichs erfolgt ausschließlich über das Mausrad. Durch Klicken auf das Mausrad oder alternativ durch Drücken der Taste **0** wird der Zoomfaktor auf 100 Prozent (Normalansicht) zurückgesetzt.
 
 Der Zoomvorgang bezieht sich immer exakt auf die aktuelle Mausposition. Diese bleibt beim Zoomen der Bezugspunkt.
 
